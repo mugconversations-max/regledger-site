@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RegLedger: Gambling Regulation News and Updates</title>
+<meta name="description" content="News and developments in gambling regulation: licensing, tax, sweepstakes laws and enforcement across Ontario, US states, the UK and Asia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EDF1F5; --card:#FFFFFF; --ink:#13243B; --muted:#51627A;
+  --line:#CBD5E1; --accent:#0B6E6B; --accent-ink:#FFFFFF; --flag:#B4361F;
+  --head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;
+  --body:"Source Sans 3",Segoe UI,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 var(--body)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.notice{background:var(--ink);color:#E6EDF5;font-size:15px;padding:8px 0}
+.notice a{color:#9FE3DF}
+header.site{padding:22px 0 10px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:baseline;justify-content:space-between}
+.brand{font:800 30px/1 var(--head);letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+nav a{color:var(--ink);text-decoration:none;margin-right:18px;font-weight:600}
+nav a:hover{color:var(--accent);text-decoration:underline}
+h1{font:800 clamp(32px,5vw,52px)/1.05 var(--head);letter-spacing:-.02em;margin:26px 0 12px;max-width:16em}
+.lede{max-width:34em;color:var(--muted);margin:0 0 26px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.filters button{font:600 16px var(--body);padding:7px 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.layout{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:start}
+.post{background:var(--card);border-left:6px solid var(--accent);padding:18px 22px;margin:0 0 16px;border-radius:4px}
+.post[data-j="us"]{border-left-color:#2F4B8F}
+.post[data-j="uk"]{border-left-color:#7A3E8E}
+.post[data-j="asia"]{border-left-color:#B4701F}
+.post h2{font:600 22px/1.25 var(--head);margin:4px 0 6px}
+.post h2 a{color:var(--ink);text-decoration:none}
+.post h2 a:hover{text-decoration:underline}
+.meta{font-size:15px;color:var(--muted);margin:0}
+.post p.sum{margin:8px 0 0}
+.todo{color:var(--flag);font-weight:600}
+.lead h2{font-size:30px}
+aside .box{background:var(--card);border-radius:4px;padding:18px 20px;margin:0 0 16px}
+aside h3{font:600 19px var(--head);margin:0 0 10px}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:16px}
+aside li:first-child{border-top:0}
+.chip{font-size:14px;font-weight:600;padding:1px 10px;border-radius:999px;background:#DCEFEE;color:#074B49;white-space:nowrap}
+.chip.watch{background:#FBE6C9;color:#6B3F05}
+.chip.change{background:#F7D9D3;color:#7E2412}
+.where{border:2px dashed var(--line);background:transparent}
+.where small{color:var(--muted)}
+footer{margin-top:40px;background:var(--ink);color:#C9D5E3;padding:30px 0 40px;font-size:15px}
+footer a{color:#9FE3DF}
+footer p{max-width:46em;margin:0 0 12px}
+@media (max-width:820px){.layout{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.post{transition:transform .15s}.post:hover{transform:translateX(3px)}}
+</style>
+</head>
+<body>
+
+<div class="notice"><div class="wrap">Affiliate disclosure: some links on this site are affiliate links. We may earn a commission at no cost to you. <a href="#disclosure">Read more</a></div></div>
+
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="/">RegLedger</a>
+  <nav aria-label="Main">
+    <a href="#news">News</a><a href="#tracker">Tracker</a><a href="#where">Licensed operators</a><a href="#about">About</a>
+  </nav>
+</header>
+
+<h1>Gambling regulation news, by jurisdiction</h1>
+<p class="lede">Licensing, tax, sweepstakes law and enforcement updates from Ontario, the US, the UK and Asia, each linked to its official source.</p>
+
+<div class="filters" role="group" aria-label="Filter by jurisdiction">
+  <button type="button" data-f="all" aria-pressed="true">All</button>
+  <button type="button" data-f="ontario" aria-pressed="false">Ontario</button>
+  <button type="button" data-f="us" aria-pressed="false">US states</button>
+  <button type="button" data-f="uk" aria-pressed="false">UK</button>
+  <button type="button" data-f="asia" aria-pressed="false">Asia</button>
+</div>
+
+<div class="layout" id="news">
+<main>
+
+<article class="post lead" data-j="ontario">
+  <p class="meta">Ontario · <time datetime="2026-12-13">Dec 13, 2026</time></p>
+  <h2><a href="/news/sample-ontario-story/">Sample headline: replace with your lead regulation story</a></h2>
+  <p class="sum">Write two sentences: what changed, who it affects, and when it takes effect. <span class="todo">Placeholder. Add a verified source link (AGCO, iGaming Ontario or the official notice) before publishing.</span></p>
+</article>
+
+<article class="post" data-j="us">
+  <p class="meta">US states · <time datetime="2026-12-12">Dec 12, 2026</time></p>
+  <h2><a href="/news/sample-us-story/">Sample headline: state sweepstakes or online casino bill</a></h2>
+  <p class="sum">Summarize the bill or ruling, its status and the effective date. <span class="todo">Placeholder. Cite the legislature page or the regulator's press release.</span></p>
+</article>
+
+<article class="post" data-j="uk">
+  <p class="meta">UK · <time datetime="2026-12-11">Dec 11, 2026</time></p>
+  <h2><a href="/news/sample-uk-story/">Sample headline: UKGC consultation or enforcement action</a></h2>
+  <p class="sum">State the rule change or penalty and what operators must now do. <span class="todo">Placeholder. Link the UK Gambling Commission notice.</span></p>
+</article>
+
+<article class="post" data-j="asia">
+  <p class="meta">Asia · <time datetime="2026-12-10">Dec 10, 2026</time></p>
+  <h2><a href="/news/sample-asia-story/">Sample headline: Philippines or SEA licensing update</a></h2>
+  <p class="sum">Explain the licensing or enforcement change and who it applies to. <span class="todo">Placeholder. Link the regulator's announcement (for example PAGCOR).</span></p>
+</article>
+
+<article class="post" data-j="us">
+  <p class="meta">US states · <time datetime="2026-12-09">Dec 9, 2026</time></p>
+  <h2><a href="/news/sample-us-story-2/">Sample headline: gambling tax change</a></h2>
+  <p class="sum">Give the old and new rate, the date and the source. <span class="todo">Placeholder. Do not publish figures without a verified source.</span></p>
+</article>
+
+</main>
+
+<aside>
+  <section class="box" id="tracker">
+    <h3>Regulation tracker</h3>
+    <ul>
+      <li>Ontario <span class="chip">Regulated</span></li>
+      <li>US sweepstakes <span class="chip change">Changing</span></li>
+      <li>United Kingdom <span class="chip watch">Under review</span></li>
+      <li>Philippines <span class="chip watch">Under review</span></li>
+    </ul>
+    <p class="meta"><span class="todo">Sample statuses.</span> Update each one from official sources.</p>
+  </section>
+
+  <section class="box where" id="where">
+    <h3>Licensed operators</h3>
+    <p><small>Add operators licensed in the reader's jurisdiction. Mark every affiliate link with <code>rel="sponsored nofollow"</code>.</small></p>
+    <p><a href="https://example.com/your-affiliate-link" rel="sponsored nofollow noopener">Operator name</a> <small>18+/19+/21+ per jurisdiction. T&amp;Cs apply.</small></p>
+  </section>
+</aside>
+</div>
+
+<section id="about" class="box" style="margin-top:30px;max-width:44em">
+  <h3 style="font:600 19px var(--head);margin:0 0 8px">About RegLedger</h3>
+  <p style="margin:0">RegLedger reports on gambling regulation. Add your name, background and how you verify stories here. Named authors and sourcing build trust with readers, Google and affiliate managers.</p>
+</section>
+</div>
+
+<footer>
+<div class="wrap">
+  <p id="disclosure"><strong>Affiliate disclosure.</strong> RegLedger earns commission from some operators we link to. This never changes how we report on regulation.</p>
+  <p><strong>Not legal advice.</strong> Content is for information only. Check the official regulator before acting.</p>
+  <p><strong>Play responsibly.</strong> Must be of legal gambling age in your jurisdiction (18+, 19+ in Ontario, 21+ in many US states). Help: <a href="https://www.ncpgambling.org/" rel="noopener">NCPG</a>, <a href="https://www.begambleaware.org/" rel="noopener">BeGambleAware</a>, <a href="https://www.connexontario.ca/" rel="noopener">ConnexOntario</a>.</p>
+  <p>&copy; 2026 RegLedger · <a href="/privacy/">Privacy</a> · <a href="/contact/">Contact</a></p>
+</div>
+</footer>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button'),posts=document.querySelectorAll('.post');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    posts.forEach(function(p){p.hidden=!(f==='all'||p.getAttribute('data-j')===f)});
+  })});
+})();
+</script>
+</body>
+</html>
